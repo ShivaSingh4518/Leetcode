@@ -65,6 +65,7 @@
 |  |
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/ShivaSingh4518/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
+| [0232-implement-queue-using-stacks](https://github.com/ShivaSingh4518/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/ShivaSingh4518/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0739-daily-temperatures](https://github.com/ShivaSingh4518/Leetcode/tree/master/0739-daily-temperatures) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ShivaSingh4518/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -215,9 +216,14 @@
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/ShivaSingh4518/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/ShivaSingh4518/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 ## Simulation
 |  |
 | ------- |
 | [0950-reveal-cards-in-increasing-order](https://github.com/ShivaSingh4518/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
+## Design
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/ShivaSingh4518/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
