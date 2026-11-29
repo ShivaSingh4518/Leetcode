@@ -125,6 +125,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/ShivaSingh4518/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0739-daily-temperatures](https://github.com/ShivaSingh4518/Leetcode/tree/master/0739-daily-temperatures) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ShivaSingh4518/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/ShivaSingh4518/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ShivaSingh4518/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/ShivaSingh4518/Leetcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
@@ -150,6 +151,7 @@
 | [0075-sort-colors](https://github.com/ShivaSingh4518/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ShivaSingh4518/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/ShivaSingh4518/Leetcode/tree/master/0169-majority-element) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/ShivaSingh4518/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ShivaSingh4518/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Counting
 |  |
@@ -210,4 +212,12 @@
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/ShivaSingh4518/Leetcode/tree/master/0739-daily-temperatures) |
+## Queue
+|  |
+| ------- |
+| [0950-reveal-cards-in-increasing-order](https://github.com/ShivaSingh4518/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
+## Simulation
+|  |
+| ------- |
+| [0950-reveal-cards-in-increasing-order](https://github.com/ShivaSingh4518/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 <!---LeetCode Topics End-->
