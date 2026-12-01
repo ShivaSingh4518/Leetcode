@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/ShivaSingh4518/Leetcode/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/ShivaSingh4518/Leetcode/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/ShivaSingh4518/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/ShivaSingh4518/Leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ShivaSingh4518/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -109,6 +110,7 @@
 | [0002-add-two-numbers](https://github.com/ShivaSingh4518/Leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/ShivaSingh4518/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/ShivaSingh4518/Leetcode/tree/master/0009-palindrome-number) |
+| [0069-sqrtx](https://github.com/ShivaSingh4518/Leetcode/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/ShivaSingh4518/Leetcode/tree/master/0202-happy-number) |
 | [2965-find-missing-and-repeated-values](https://github.com/ShivaSingh4518/Leetcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Array
@@ -226,4 +228,8 @@
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/ShivaSingh4518/Leetcode/tree/master/0232-implement-queue-using-stacks) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/ShivaSingh4518/Leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
